@@ -12,19 +12,19 @@
 | Shortest path | Dijkstra | Distances are not negative | O(V^2) |
 | Route | Nearest neighbour | TSP is NP-hard, so use a quick approximation | O(k x V^2) |
 
-![Flowchart](flowchart.png)
+![Flowchart](images/flowchart.png)
 
 ### Phase 2 - Sorting and Packing
 Parcels sorted by deadline (earliest first). The DP table is filled with
 `table[i][w] = max(table[i-1][w], table[i-1][w - weight] + priority)`.
 Demo (capacity 30 kg): parcels 2, 1, 5 chosen, total priority 20. See `main_output.txt`.
 
-![Phase 2 Output](phase2.png)
+![Phase 2 Output](images/phase2.png)
 
 ### Phase 3 - Route
 Dijkstra from depot 0 gives all shortest distances. Nearest neighbour over stops 3, 5, 6 gives route 0 -> 3 -> 6 -> 5 -> 0, length 20.
 
-![Phase 2 Output](phase3.png)
+![Phase 3 Output](images/phase3.png)
 
 ### Phase 4 - Testing
 Sizes 10 to 400 parcels, fixed random seed, runtime in ms
@@ -50,7 +50,7 @@ it runs Dijkstra once per stop.
 
 Future improvements: heap-based Dijkstra, 2-opt on the route, one-row knapsack.
 
-![Phase 4 Output](phase4.png)
+![Phase 4 Output](images/phase4.png)
 
 ### Phase 5 - Result
 The system sorted 8 parcels, chose the best 30 kg load (priority 20) and found a route of length 20. Nearest neighbour is not always optimal but is fast.
