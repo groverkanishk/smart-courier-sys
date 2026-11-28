@@ -1,0 +1,6 @@
+10 parcels | sort 0.03 | knapsack 0.18 | dijkstra 0.04 | tsp 0.13 ms
+50 parcels | sort 0.12 | knapsack 0.77 | dijkstra 0.11 | tsp 1.68 ms
+100 parcels | sort 0.21 | knapsack 1.48 | dijkstra 0.31 | tsp 6.19 ms
+200 parcels | sort 0.45 | knapsack 3.36 | dijkstra 1.15 | tsp 39.00 ms
+400 parcels | sort 1.41 | knapsack 9.01 | dijkstra 4.97 | tsp 170.54 ms
+All checks passed
